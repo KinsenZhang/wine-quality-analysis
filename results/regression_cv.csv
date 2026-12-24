@@ -1,0 +1,5 @@
+﻿model,rmse_mean,rmse_std,mae_mean,mae_std,r2_mean
+RandomForest,0.6112,0.0041,0.4433,0.0053,0.5096
+HistGradientBoosting,0.635,0.0063,0.4782,0.0038,0.4709
+Ridge,0.7343,0.0034,0.5698,0.0044,0.2924
+Dummy (mean),0.8732,0.008,0.6856,0.0116,-0.0006

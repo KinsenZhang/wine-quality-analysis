@@ -1,0 +1,5 @@
+﻿model,roc_auc,roc_auc_std,pr_auc,f1,accuracy
+RandomForest,0.9182,0.0136,0.775,0.646,0.8826
+HistGradientBoosting,0.9098,0.0142,0.7389,0.6561,0.8812
+LogisticRegression,0.8104,0.014,0.5042,0.3642,0.8167
+Dummy (prior),0.5,0.0,0.1966,0.0,0.8034

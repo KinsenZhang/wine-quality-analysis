@@ -1,0 +1,12 @@
+{
+  "mean": {
+    "HistGradientBoosting": 0.6336,
+    "RandomForest": 0.6123,
+    "Ridge": 0.7343
+  },
+  "std": {
+    "HistGradientBoosting": 0.003,
+    "RandomForest": 0.0041,
+    "Ridge": 0.0002
+  }
+}

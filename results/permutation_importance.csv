@@ -1,0 +1,13 @@
+﻿feature,importance_mean,importance_std
+alcohol,0.2464,0.0136
+volatile acidity,0.1228,0.0075
+free sulfur dioxide,0.0819,0.0069
+sulphates,0.0516,0.0037
+total sulfur dioxide,0.0329,0.0033
+residual sugar,0.0315,0.0031
+pH,0.0276,0.0028
+chlorides,0.0267,0.0013
+citric acid,0.0228,0.0022
+density,0.0212,0.0014
+fixed acidity,0.0189,0.0013
+is_white,0.0002,0.0002

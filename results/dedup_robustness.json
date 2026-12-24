@@ -1,0 +1,6 @@
+{
+  "n_rows_after_dedup": 5320,
+  "removed_rows": 1177,
+  "rmse_mean": 0.6848444582186897,
+  "rmse_std": 0.014490767223202788
+}

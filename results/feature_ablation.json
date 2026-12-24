@@ -1,0 +1,14 @@
+[
+  {
+    "feature_set": "physical features only",
+    "n_features": 12,
+    "rmse_mean": 0.6112,
+    "rmse_std": 0.0041
+  },
+  {
+    "feature_set": "+ domain ratio features",
+    "n_features": 16,
+    "rmse_mean": 0.6093,
+    "rmse_std": 0.0057
+  }
+]

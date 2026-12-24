@@ -1,0 +1,10 @@
+﻿seed,model,rmse_mean,rmse_std
+0,Ridge,0.7342,0.0224
+0,RandomForest,0.6117,0.0268
+0,HistGradientBoosting,0.6324,0.0249
+1,Ridge,0.7345,0.0196
+1,RandomForest,0.6166,0.0139
+1,HistGradientBoosting,0.637,0.0156
+2,Ridge,0.7342,0.0226
+2,RandomForest,0.6086,0.0183
+2,HistGradientBoosting,0.6314,0.0195

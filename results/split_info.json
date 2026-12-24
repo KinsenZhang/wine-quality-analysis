@@ -1,0 +1,18 @@
+{
+  "n_train": 5197,
+  "n_test": 1300,
+  "test_rows": 1300,
+  "test_quality_distribution": {
+    "3": 6,
+    "4": 44,
+    "5": 427,
+    "6": 568,
+    "7": 216,
+    "8": 38,
+    "9": 1
+  },
+  "test_type_counts": {
+    "white": 980,
+    "red": 320
+  }
+}

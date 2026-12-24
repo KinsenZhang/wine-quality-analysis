@@ -1,0 +1,91 @@
+{
+  "dataset": "UCI Wine Quality (red + white)",
+  "source": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+  "license": "CC BY 4.0",
+  "red_rows": 1599,
+  "white_rows": 4898,
+  "rows": 6497,
+  "columns": 14,
+  "missing_values_total": 0,
+  "red_duplicates": 240,
+  "white_duplicates": 937,
+  "duplicates_total": 1179,
+  "quality_distribution": {
+    "red": {
+      "3": 10,
+      "4": 53,
+      "5": 681,
+      "6": 638,
+      "7": 199,
+      "8": 18
+    },
+    "white": {
+      "3": 20,
+      "4": 163,
+      "5": 1457,
+      "6": 2198,
+      "7": 880,
+      "8": 175,
+      "9": 5
+    },
+    "all": {
+      "3": 30,
+      "4": 216,
+      "5": 2138,
+      "6": 2836,
+      "7": 1079,
+      "8": 193,
+      "9": 5
+    }
+  },
+  "quality_summary": {
+    "count": {
+      "red": 1599.0,
+      "white": 4898.0
+    },
+    "mean": {
+      "red": 5.636,
+      "white": 5.878
+    },
+    "std": {
+      "red": 0.808,
+      "white": 0.886
+    },
+    "min": {
+      "red": 3.0,
+      "white": 3.0
+    },
+    "25%": {
+      "red": 5.0,
+      "white": 5.0
+    },
+    "50%": {
+      "red": 6.0,
+      "white": 6.0
+    },
+    "75%": {
+      "red": 6.0,
+      "white": 6.0
+    },
+    "max": {
+      "red": 8.0,
+      "white": 9.0
+    }
+  },
+  "file_sha256": {
+    "winequality-red.csv": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "winequality-white.csv": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "pandas": "3.0.1",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "unique_feature_vectors": 5318,
+  "duplicate_groups": 993,
+  "rows_in_duplicate_groups": 2172,
+  "max_duplicate_group_size": 8
+}

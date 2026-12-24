@@ -1,0 +1,6 @@
+{
+  "comparison": "RandomForest vs Ridge",
+  "metric": "fold RMSE",
+  "t_statistic": -52.812211814389926,
+  "p_value_two_sided": 7.694430350426869e-07
+}

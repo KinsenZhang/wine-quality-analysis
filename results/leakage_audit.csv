@@ -1,0 +1,11 @@
+﻿seed,scheme,rmse,leak_rate
+0,random,0.6133,0.2823
+0,group,0.6987,0.0
+1,random,0.6119,0.2469
+1,group,0.6678,0.0
+2,random,0.6016,0.2769
+2,group,0.7051,0.0
+3,random,0.5891,0.2908
+3,group,0.6851,0.0
+4,random,0.6055,0.2838
+4,group,0.6686,0.0

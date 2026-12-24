@@ -1,0 +1,79 @@
+{
+  "per_seed": [
+    {
+      "seed": 0,
+      "scheme": "random",
+      "rmse": 0.6132968280102442,
+      "leak_rate": 0.2823076923076923
+    },
+    {
+      "seed": 0,
+      "scheme": "group",
+      "rmse": 0.6987498162453394,
+      "leak_rate": 0.0
+    },
+    {
+      "seed": 1,
+      "scheme": "random",
+      "rmse": 0.611930716822861,
+      "leak_rate": 0.2469230769230769
+    },
+    {
+      "seed": 1,
+      "scheme": "group",
+      "rmse": 0.6678012463604811,
+      "leak_rate": 0.0
+    },
+    {
+      "seed": 2,
+      "scheme": "random",
+      "rmse": 0.6016167624081266,
+      "leak_rate": 0.27692307692307694
+    },
+    {
+      "seed": 2,
+      "scheme": "group",
+      "rmse": 0.7051109416638921,
+      "leak_rate": 0.0
+    },
+    {
+      "seed": 3,
+      "scheme": "random",
+      "rmse": 0.5891073594388468,
+      "leak_rate": 0.2907692307692308
+    },
+    {
+      "seed": 3,
+      "scheme": "group",
+      "rmse": 0.6850869443135563,
+      "leak_rate": 0.0
+    },
+    {
+      "seed": 4,
+      "scheme": "random",
+      "rmse": 0.6054967826316051,
+      "leak_rate": 0.28384615384615386
+    },
+    {
+      "seed": 4,
+      "scheme": "group",
+      "rmse": 0.6685663982093288,
+      "leak_rate": 0.0
+    }
+  ],
+  "summary": {
+    "rmse_mean": {
+      "group": 0.6851,
+      "random": 0.6043
+    },
+    "rmse_std": {
+      "group": 0.017,
+      "random": 0.0097
+    },
+    "leak_rate_mean": {
+      "group": 0.0,
+      "random": 0.2762
+    }
+  },
+  "note": "leak_rate = share of test rows whose exact feature vector also appears in training"
+}

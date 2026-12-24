@@ -1,0 +1,11 @@
+﻿type,feature,importance_mean
+red,alcohol,0.1878
+red,sulphates,0.1162
+red,volatile acidity,0.0748
+red,total sulfur dioxide,0.0357
+red,free sulfur dioxide,0.0123
+white,alcohol,0.2834
+white,volatile acidity,0.1069
+white,free sulfur dioxide,0.0823
+white,pH,0.0357
+white,residual sugar,0.0343

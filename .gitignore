@@ -1,0 +1,10 @@
+# local dependencies / caches
+.venv/
+.pydeps/
+.tmp/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# office preview / temporary output
+.dsh-office-*/
