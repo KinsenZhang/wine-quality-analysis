@@ -50,6 +50,7 @@ pip install -r requirements.txt
 python src/download_data.py
 python src/run_analysis.py
 python src/make_report.py
+python src/verify_report.py   # 可选：核对报告与结果文件的关键数字
 ```
 
 `run_analysis.py` 约 1—2 分钟可跑完（视 CPU 而定）。PDF 已随仓库提供；修改 Word 报告后可用 Word 或 LibreOffice 重新导出。报告封面的课程名、姓名、学号、班级、日期和 GitHub 地址常量位于 `src/make_report.py` 顶部，修改后重跑脚本即可。
